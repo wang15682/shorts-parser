@@ -4,6 +4,8 @@
 
 > 无需构建、无需后端、无需数据库。整个应用就是一个 `index.html`，可直接丢到任意静态托管（GitHub Pages、Cloudflare Pages、Vercel、Netlify 等）。
 
+**在线访问**：https://wang15682.github.io/shorts-parser/
+
 ---
 
 ## 功能特性
