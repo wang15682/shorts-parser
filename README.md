@@ -54,6 +54,7 @@
 
 > 仓库已包含 `.nojekyll` 空文件，确保 Pages 不经过 Jekyll 处理、原样输出 `index.html`。
 > 若想改用 Actions 自动部署，可启用随附的 `.github/workflows/deploy.yml`（二选一即可，别同时用两种方式）。
+> 若 Actions 历史运行报 “Get Pages site failed / Not Found”，说明当时 Pages 未切到 GitHub Actions；当前使用分支部署时，这类旧失败记录不影响线上访问。
 
 ### 本地运行
 
